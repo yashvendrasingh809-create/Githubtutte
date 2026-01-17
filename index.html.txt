@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Money Double in 5 Days</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #f2f2f2;
+      text-align: center;
+    }
+    .box {
+      background: white;
+      padding: 20px;
+      margin: 30px auto;
+      width: 300px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px gray;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      background: green;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: darkgreen;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>💰 Money Double in 5 Days</h1>
+  <p>Start with ₹1000 (Demo Website)</p>
+
+  <div class="box">
+    <h2>🎮 Click Game</h2>
+    <p>Points: <span id="points">0</span></p>
+    <button onclick="addPoint()">Click Me</button>
+  </div>
+
+  <div class="box">
+    <h2>📋 Daily Task</h2>
+    <p>Login Task Completed: <span id="task">No</span></p>
+    <button onclick="completeTask()">Complete Task</button>
+  </div>
+
+  <div class="box">
+    <h2>💸 Result (Demo)</h2>
+    <p>Amount: ₹<span id="money">1000</span></p>
+  </div>
+
+<script>
+  let points = 0;
+  let money = 1000;
+
+  function addPoint() {
+    points++;
+    money += 10;
+    document.getElementById("points").innerHTML = points;
+    document.getElementById("money").innerHTML = money;
+  }
+
+  function completeTask() {
+    document.getElementById("task").innerHTML = "Yes";
+    money += 50;
+    document.getElementById("money").innerHTML = money;
+  }
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html>
+<head>
+  <title>Money Double in 5 Days</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #f2f2f2;
+      text-align: center;
+    }
+    .box {
+      background: white;
+      padding: 20px;
+      margin: 30px auto;
+      width: 300px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px gray;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      background: green;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: darkgreen;
+    }
+  </style>
+</head>
+<!DOCTYPE html><html>
+<head>
+  <title>Money Double in 5 Days</title>
+  <style>
+    body { font-family: Arial; background: #f2f2f2; text-align: center; }
+    .box { background: white; padding: 20px; margin: 20px auto; width: 320px; border-radius: 10px; box-shadow: 0 0 10px gray; }
+    input { padding: 8px; width: 90%; margin: 5px; }
+    button { padding: 10px 20px; font-size: 16px; background: green; color: white; border: none; border-radius: 5px; cursor: pointer; }
+    button:hover { background: darkgreen; }
+  </style>
+</head>
+<body><h1>💰 Money Double in 5 Days</h1>
+<p>Demo Website</p><!-- LOGIN --><div class="box" id="loginBox">
+  <h2>🔐 Login</h2>
+  <input id="user" placeholder="Username"><br>
+  <input id="pass" type="password" placeholder="Password"><br><br>
+  <button onclick="login()">Login</button>
+</div><!-- DASHBOARD --><div id="dashboard" style="display:none;">  <div class="box">
+    <h2>🎮 Spin Wheel</h2>
+    <p>You Won: ₹<span id="reward">0</span></p>
+    <button onclick="spin()">SPIN</button>
+  </div>  <div class="box">
+    <h2>💸 Balance</h2>
+    <p>₹<span id="money">1000</span></p>
+  </div></div><script>
+let money = 1000;
+
+function login(){
+  let u = document.getElementById('user').value;
+  let p = document.getElementById('pass').value;
+  if(u && p){
+    document.getElementById('loginBox').style.display='none';
+    document.getElementById('dashboard').style.display='block';
+  } else {
+    alert('Enter username & password');
+  }
+}
+
+function spin(){
+  let win = Math.floor(Math.random()*91)+10; // 10–100
+  money += win;
+  document.getElementById('reward').innerHTML = win;
+  document.getElementById('money').innerHTML = money;
+}
+</script></body>
+</html>
+<body>
+
+  <h1>💰 Money Double in 5 Days</h1>
+  <p>Start with ₹1000 (Demo Website)</p>
+
+  <div class="box">
+    <h2>🎮 Click Game</h2>
+    <p>Points: <span id="points">0</span></p>
+    <button onclick="addPoint()">Click Me</button>
+  </div>
+
+  <div class="box">
+    <h2>📋 Daily Task</h2>
+    <p>Login Task Completed: <span id="task">No</span></p>
+    <button onclick="completeTask()">Complete Task</button>
+  </div>
+
+  <div class="box">
+    <h2>💸 Result (Demo)</h2>
+    <p>Amount: ₹<span id="money">1000</span></p>
+  </div>
+
+<script>
+  let points = 0;
+  let money = 1000;
+
+  function addPoint() {
+    points++;
+    money += 10;
+    document.getElementById("points").innerHTML = points;
+    document.getElementById("money").innerHTML = money;
+  }
+
+  function completeTask() {
+    document.getElementById("task").innerHTML = "Yes";
+    money += 50;
+    document.getElementById("money").innerHTML = money;
+  }
+</script>
+
+</body>
+</html>
+
